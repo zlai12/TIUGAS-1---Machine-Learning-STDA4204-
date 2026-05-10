@@ -1,0 +1,100 @@
+ID;Nama;Jenis_Kelamin;Prodi;Status;Nilai_Akhir;Tanggal_Ujian;Umur;Nama_enc;Jenis_Kelamin_enc;Prodi_enc;Status_enc;Nilai_Akhir_enc
+MH001;Iwan;Laki-laki;Teknik Komputer;Aktif;C;13/04/2020;23.0;8;0;3;0;2
+MH002;Eka;Perempuan;Teknik Komputer;Lulus;E;11/12/2020;28.0;4;1;3;3;4
+MH003;Iwan;Laki-laki;Teknik Komputer;Aktif;C;21/11/2021;23.0;8;0;3;0;2
+MH004;Eka;Perempuan;Teknik Komputer;Aktif;D;19/08/2021;18.0;4;1;3;0;3
+MH005;Joko;Perempuan;Data Science;Aktif;C;05/01/2020;26.0;9;1;0;0;2
+MH006;Gita;Perempuan;Teknik Komputer;Aktif;C;15/10/2021;20.0;6;1;3;0;2
+MH007;Adi;Laki-laki;Data Science;DO;C;15/01/2020;21.0;0;0;0;2;2
+MH008;Joko;Perempuan;Data Science;Cuti;C;16/09/2020;19.0;9;1;0;1;2
+MH009;Iwan;Laki-laki;Informatika;Aktif;B;06/02/2021;25.0;8;0;1;0;1
+MH010;Hana;Laki-laki;Informatika;Aktif;D;12/02/2020;19.0;7;0;1;0;3
+MH011;Joko;Perempuan;Informatika;Lulus;E;10/10/2020;26.0;9;1;1;3;4
+MH012;Dina;Laki-laki;Data Science;Cuti;A;02/12/2022;26.0;3;0;0;1;0
+MH013;Budi;Perempuan;Teknik Komputer;Aktif;D;19/02/2021;23.0;1;1;3;0;3
+MH014;Iwan;Perempuan;Informatika;Aktif;A;17/06/2020;18.0;8;1;1;0;0
+MH015;Citra;Laki-laki;Sistem Informasi;Cuti;C;22/04/2022;25.0;2;0;2;1;2
+MH016;Eka;Laki-laki;Sistem Informasi;Lulus;E;11/02/2020;19.0;4;0;2;3;4
+MH017;Dina;Laki-laki;Informatika;Aktif;C;31/12/2022;29.0;3;0;1;0;2
+MH018;Eka;Perempuan;Sistem Informasi;Cuti;C;06/11/2020;27.0;4;1;2;1;2
+MH019;Farhan;Perempuan;Informatika;DO;C;19/09/2020;25.0;5;1;1;2;2
+MH020;Eka;Laki-laki;Informatika;DO;B;10/12/2022;27.0;4;0;1;2;1
+MH021;Eka;Laki-laki;Teknik Komputer;Cuti;A;18/05/2020;20.0;4;0;3;1;0
+MH022;Dina;Perempuan;Teknik Komputer;DO;C;26/05/2020;18.0;3;1;3;2;2
+MH023;Budi;Laki-laki;Teknik Komputer;Cuti;B;03/09/2020;27.0;1;0;3;1;1
+MH024;Eka;Laki-laki;Sistem Informasi;Lulus;A;20/02/2021;19.0;4;0;2;3;0
+MH025;Gita;Perempuan;Informatika;Lulus;D;08/07/2022;23.0;6;1;1;3;3
+MH026;Iwan;Laki-laki;Teknik Komputer;Aktif;C;01/08/2021;20.0;8;0;3;0;2
+MH027;Hana;Perempuan;Informatika;DO;C;10/05/2020;26.0;7;1;1;2;2
+MH028;Gita;Laki-laki;Informatika;DO;C;16/03/2020;19.0;6;0;1;2;2
+MH029;Iwan;Perempuan;Data Science;Cuti;C;05/05/2020;20.0;8;1;0;1;2
+MH030;Joko;Laki-laki;Informatika;Lulus;E;18/06/2021;20.0;9;0;1;3;4
+MH031;Eka;Laki-laki;Data Science;DO;B;15/10/2022;27.0;4;0;0;2;1
+MH032;Adi;Laki-laki;Teknik Komputer;Aktif;C;25/08/2022;29.0;0;0;3;0;2
+MH033;Iwan;Perempuan;Sistem Informasi;Cuti;B;04/07/2021;18.0;8;1;2;1;1
+MH034;Dina;Perempuan;Teknik Komputer;DO;E;26/10/2021;22.0;3;1;3;2;4
+MH035;Gita;Perempuan;Informatika;Cuti;D;06/09/2020;22.0;6;1;1;1;3
+MH036;Joko;Perempuan;Informatika;Lulus;C;08/07/2021;20.0;9;1;1;3;2
+MH037;Hana;Perempuan;Informatika;Cuti;A;30/07/2022;23.0;7;1;1;1;0
+MH038;Farhan;Laki-laki;Data Science;Cuti;C;22/08/2020;27.0;5;0;0;1;2
+MH039;Joko;Laki-laki;Sistem Informasi;Cuti;E;27/12/2022;25.0;9;0;2;1;4
+MH040;Citra;Laki-laki;Informatika;Cuti;C;21/03/2022;29.0;2;0;1;1;2
+MH041;Gita;Laki-laki;Teknik Komputer;DO;C;26/03/2021;22.0;6;0;3;2;2
+MH042;Iwan;Perempuan;Data Science;Cuti;A;20/07/2022;29.0;8;1;0;1;0
+MH043;Hana;Perempuan;Teknik Komputer;Cuti;C;12/04/2020;21.0;7;1;3;1;2
+MH044;Farhan;Laki-laki;Sistem Informasi;DO;C;08/10/2020;22.0;5;0;2;2;2
+MH045;Farhan;Laki-laki;Teknik Komputer;Lulus;A;07/07/2022;18.0;5;0;3;3;0
+MH046;Gita;Laki-laki;Sistem Informasi;Aktif;A;16/06/2020;30.0;6;0;2;0;0
+MH047;Dina;Perempuan;Teknik Komputer;Cuti;B;31/03/2020;27.0;3;1;3;1;1
+MH048;Farhan;Laki-laki;Sistem Informasi;DO;D;14/10/2020;19.0;5;0;2;2;3
+MH049;Adi;Laki-laki;Data Science;DO;C;18/05/2021;23.0;0;0;0;2;2
+MH050;Eka;Perempuan;Informatika;DO;C;01/10/2021;21.0;4;1;1;2;2
+MH051;Farhan;Perempuan;Teknik Komputer;Aktif;A;27/01/2021;19.0;5;1;3;0;0
+MH052;Hana;Laki-laki;Data Science;Cuti;A;07/11/2022;23.0;7;0;0;1;0
+MH053;Dina;Laki-laki;Sistem Informasi;DO;A;29/11/2020;25.0;3;0;2;2;0
+MH054;Adi;Perempuan;Informatika;Lulus;C;08/08/2020;18.0;0;1;1;3;2
+MH055;Citra;Laki-laki;Data Science;DO;C;01/09/2021;27.0;2;0;0;2;2
+MH056;Citra;Perempuan;Data Science;Lulus;A;20/02/2020;26.0;2;1;0;3;0
+MH057;Joko;Perempuan;Sistem Informasi;DO;C;14/07/2022;29.0;9;1;2;2;2
+MH058;Gita;Laki-laki;Data Science;Aktif;D;13/02/2022;21.0;6;0;0;0;3
+MH059;Joko;Perempuan;Informatika;Aktif;B;17/05/2022;23.0;9;1;1;0;1
+MH060;Joko;Laki-laki;Sistem Informasi;DO;D;31/01/2020;26.0;9;0;2;2;3
+MH061;Hana;Perempuan;Informatika;Lulus;E;30/09/2020;23.0;7;1;1;3;4
+MH062;Citra;Perempuan;Teknik Komputer;Cuti;A;30/10/2022;29.0;2;1;3;1;0
+MH063;Eka;Perempuan;Data Science;Cuti;D;11/06/2020;25.0;4;1;0;1;3
+MH064;Eka;Laki-laki;Teknik Komputer;Lulus;C;25/09/2020;30.0;4;0;3;3;2
+MH065;Joko;Laki-laki;Data Science;Cuti;B;14/08/2022;25.0;9;0;0;1;1
+MH066;Eka;Laki-laki;Informatika;Cuti;C;31/03/2020;26.0;4;0;1;1;2
+MH067;Iwan;Perempuan;Sistem Informasi;DO;C;09/05/2022;29.0;8;1;2;2;2
+MH068;Citra;Perempuan;Teknik Komputer;Cuti;B;08/09/2021;28.0;2;1;3;1;1
+MH069;Hana;Perempuan;Informatika;Cuti;B;21/01/2022;24.0;7;1;1;1;1
+MH070;Joko;Perempuan;Data Science;Cuti;C;07/04/2022;25.0;9;1;0;1;2
+MH071;Farhan;Laki-laki;Informatika;DO;C;15/08/2021;19.0;5;0;1;2;2
+MH072;Dina;Laki-laki;Data Science;Lulus;C;05/02/2020;29.0;3;0;0;3;2
+MH073;Adi;Perempuan;Sistem Informasi;Lulus;C;31/10/2022;23.0;0;1;2;3;2
+MH074;Adi;Laki-laki;Teknik Komputer;Aktif;D;07/03/2020;23.0;0;0;3;0;3
+MH075;Gita;Perempuan;Informatika;DO;D;13/09/2021;18.0;6;1;1;2;3
+MH076;Farhan;Perempuan;Teknik Komputer;DO;C;27/06/2021;19.0;5;1;3;2;2
+MH077;Hana;Laki-laki;Sistem Informasi;Aktif;E;17/08/2022;24.0;7;0;2;0;4
+MH078;Farhan;Laki-laki;Sistem Informasi;Aktif;C;20/12/2022;28.0;5;0;2;0;2
+MH079;Iwan;Perempuan;Informatika;Lulus;C;05/02/2020;20.0;8;1;1;3;2
+MH080;Budi;Perempuan;Sistem Informasi;Aktif;C;31/07/2021;19.0;1;1;2;0;2
+MH081;Adi;Laki-laki;Teknik Komputer;DO;C;31/12/2020;25.0;0;0;3;2;2
+MH082;Farhan;Perempuan;Informatika;Cuti;C;19/05/2020;29.0;5;1;1;1;2
+MH083;Citra;Perempuan;Informatika;Aktif;A;30/09/2022;20.0;2;1;1;0;0
+MH084;Adi;Perempuan;Sistem Informasi;Cuti;E;11/07/2022;18.0;0;1;2;1;4
+MH085;Gita;Laki-laki;Sistem Informasi;Cuti;C;20/03/2021;23.0;6;0;2;1;2
+MH086;Budi;Perempuan;Informatika;Lulus;D;30/01/2021;21.0;1;1;1;3;3
+MH087;Eka;Laki-laki;Teknik Komputer;DO;C;06/02/2022;20.0;4;0;3;2;2
+MH088;Iwan;Laki-laki;Teknik Komputer;DO;A;19/08/2020;23.0;8;0;3;2;0
+MH089;Gita;Perempuan;Sistem Informasi;Aktif;D;11/12/2022;30.0;6;1;2;0;3
+MH090;Citra;Laki-laki;Data Science;Cuti;B;03/12/2022;24.0;2;0;0;1;1
+MH091;Joko;Laki-laki;Sistem Informasi;Lulus;C;03/09/2021;25.0;9;0;2;3;2
+MH092;Eka;Laki-laki;Sistem Informasi;Cuti;C;12/11/2021;24.0;4;0;2;1;2
+MH093;Adi;Perempuan;Informatika;DO;B;20/07/2020;21.0;0;1;1;2;1
+MH094;Iwan;Perempuan;Teknik Komputer;Aktif;D;22/02/2020;26.0;8;1;3;0;3
+MH095;Gita;Laki-laki;Teknik Komputer;Aktif;D;25/02/2022;21.0;6;0;3;0;3
+MH096;Adi;Laki-laki;Sistem Informasi;Lulus;C;14/04/2021;20.0;0;0;2;3;2
+MH097;Iwan;Laki-laki;Data Science;Lulus;D;11/01/2020;23.0;8;0;0;3;3
+MH098;Eka;Perempuan;Data Science;Aktif;A;29/01/2022;22.0;4;1;0;0;0
+MH099;Hana;Perempuan;Teknik Komputer;DO;C;18/10/2021;19.0;7;1;3;2;2
